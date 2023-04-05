@@ -1,5 +1,3 @@
-## Screenshots from the Application:
-
 ### Login screen
 ![](https://github.com/fynr80/FlutterDefaultLogIn/blob/main/Screenshots_Screens/LoginScreen.png)
 ### Register screen
